@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://selyo.cn/sitemap.xml
